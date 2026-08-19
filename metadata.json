@@ -1,0 +1,6 @@
+{
+  "name": "DIGIFIXX — Digital • Design • Technology",
+  "description": "Production-ready digital agency platform and administrative system for DIGIFIXX (GLOBALFIXX GROUP), featuring dynamic service catalogs, portfolio management, content publishing, lead capture, and global branding controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
